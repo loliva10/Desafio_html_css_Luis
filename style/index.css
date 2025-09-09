@@ -1,0 +1,88 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(
+        82deg,
+        #673AB7 0%,
+        #9575CD 100%
+    );
+    min-height: 100vh;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: 50%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2px;
+}
+
+main > div {
+    background-color: #ffffff;
+    width: 60%;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-radius: 2px;
+}
+
+/* responsivo */
+@media (max-width: 480px) {
+    main {
+        width: 100%;
+        height: auto;
+    }
+
+    main > div {
+        width: 80%;  
+        height: auto;
+        padding: 20px;
+    }
+
+    #infos {
+        height: auto;
+    }
+}
+main > div > h1 {
+    color: #673AB7;
+}
+
+#infos {
+    width: 90%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.inputs {
+    width: 100%;
+}
+
+.inputs input,
+.inputs select {
+    width: 100%;
+    box-sizing: border-box;
+    height: 40px;
+    font-size: 16px;
+    padding: 2px;
+}
+
+#calcular {
+    background-color: #9575CD;
+    width: 90%;
+}
